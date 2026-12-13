@@ -13,4 +13,4 @@ Observações:
 - Apagar dados do site, trocar de aparelho ou usar navegação privada pode apagar o histórico. Exporte o backup JSON e guarde em Arquivos/iCloud.
 - O aplicativo não substitui orientação individual de profissional de educação física.
 
-Versão 2: a primeira abertura arquiva os registros v1 com a ficha antiga e inicia o novo ciclo. A chave meu-treino-v1 permanece intacta. O backup v2 inclui todos os ciclos e pesos e aceita importação v1; conflitos são mantidos em ciclos separados. A edição da ficha vale para sessões ainda não registradas. As cargas antigas eram por exercício e não são inventadas por série. O cronômetro acompanha o tempo decorrido, mas o iOS pode suspender o aplicativo em segundo plano. O arquivo ZIP antigo é histórico, não a versão publicada.
+Versão 3: a primeira abertura reinicia a ficha na semana 1 e remove as chaves locais v1/v2 após gravar v3. Os próximos acessos preservam v3. O botão Apagar todos os registros reinicia mediante confirmação. Backups antigos podem ser importados explicitamente. O ZIP antigo não é a versão publicada.
